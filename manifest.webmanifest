@@ -1,0 +1,15 @@
+{
+  "name": "Orbit 2027",
+  "short_name": "Orbit",
+  "description": "Offline personal planner. Goals to weekly actions to daily check-offs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070d1c",
+  "theme_color": "#070d1c",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
